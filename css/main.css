@@ -1,0 +1,86 @@
+/* rem y em  relativas, se pueden utilizar para tamaño font  */
+/* 1rem = 16px */
+/* 1em = ? */
+
+
+/* reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* estilos generales */
+body{
+    background-color: #0E0D0D;
+}
+
+/* estilos mobile  */
+
+/* estilos de header */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 2rem;
+}
+
+header nav ul{
+    color: whitesmoke;
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+/* estilos de main  */
+
+main{
+    height: 80vh;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(3, 25%);
+    gap: 1rem;
+    padding: 1.2rem;
+    align-content: center;
+}
+
+main div img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+main .img-dos, main .img-cinco{
+    display: none;
+}
+
+/* estilos de footer */
+
+footer{
+    text-align: center;
+    color: whitesmoke;
+}
+
+/* estilos para tablet  */
+@media (min-width: 768px){
+    header{
+        justify-content: center;
+    }
+
+    main{
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 40%);
+    }
+
+    main .img-cuatro{
+        grid-column: span 2;
+    }
+}
+
+/* estilos para desktop */
+@media (min-width: 1024px) {
+    main .img-dos, main .img-cinco{
+        display: block;
+    }
+    
+}
